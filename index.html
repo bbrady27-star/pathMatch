@@ -1,0 +1,175 @@
+<!-- Use Shortcut shift + ! to get body structure -->
+<!<!-- Use Shortcut shift + ! to get body structure -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Path Match</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stage">
+<div class="phone">
+<div class="status-bar">
+<span class="time">9:41</span>
+<span class="menu-dots" aria-hidden="true">&bull;&bull;&bull;</span>
+</div>
+
+<div class="app-header">
+<h1>PathMatch</h1>
+<p id="headerSub">Let's find careers that match your interest</p>
+</div>
+
+<!-- Quiz Screen-->
+<section class="screen is-active" data-screen="quiz">
+
+<div class="quiz-intro" id="quizIntro">
+<p class="quiz-eyebrow">Find Your Path</p>
+<h2>Let's find careers that match your interests</h2>
+<p>Answers a few questions about how you like to work, create, solve problems, and interact with others.</p>
+<button id="btnStartQuiz" class="quiz-start" type="button">Start Matching</button>
+</div>
+<div id="quizProgress" class="quiz-progress" style="display:none;"></div>
+
+<div id="quizCard" class="quiz-card" style="display:none;"></div>
+
+</section>
+
+
+<!-- Discover Screen -->
+<section class="screen" data-screen="discover">
+<div id="cardSlot"></div>
+
+<div class="actions">
+<button id="btnSkip" class="btn-skip" type="button" aria-label="Skip career">x</button>
+<button id="btnUndo" class="btn-undo" type="button" aria-label="Undo last choice">&#8635;</button>
+<button id="btnSave" class="btn-save" type="button" aria-label="Save career">&hearts;</button>
+</div>
+
+
+</section>
+
+<!-- Match Screen -->
+<section class="screen" data-screen="matches">
+<div class="screen-heading">
+<p class="quiz-eyebrow"> Your Matches</p>
+<h2>Careers you've saved</h2>
+<p>Your saved careers are ranked by how closely they match your interests.</p>
+</div>
+
+<div id="matchListPhone" class="match-list"></div>
+
+</section>
+
+<!-- Portfolio Screen-->
+<section class="screen" data-screen="profile">
+
+<div class="screen-heading">
+<p class="quiz-eyebrow">Your Profile</p>
+<h2>Your PathMatch journey</h2>
+</div>
+
+<div id="profileBody"></div>
+
+</section>
+
+<!-- Bottom NAV -->
+<nav class="bottom-nav">
+
+<button class="nav-item" data-target="discover" type="button">
+<span class="nav-icon">&#128369;</span>
+Discover
+</button>
+
+<button class="nav-item" data-target="matches" type="button">
+<span class="nav-icon">&#9734;</span>
+Matches
+</button>
+
+<button class="nav-item is-active" data-target="quiz" type="button">
+<span class="nav-icon">&#128214</span>
+Quiz
+</button>
+
+<button class="nav-item" data-target="profile" type="button">
+<span class="nav-icon">&#128100;</span>
+Profile
+</button>
+</nav>
+</div>
+
+<!-- Interest Dashboard -->
+<div class="panel interest-panel">
+
+<p class="eyebrow">Your interest proifle</p>
+<h2 class="headline">What makes<br>you, you?</h2>
+<p class="panel-desc" id="interestPanelDescription">
+Complete the PathMatch quiz to discover the interests that stand out most in how you like to think, work, create, and solve poblems.
+</p>
+
+<!-- Before Quiz -->
+<div id="interestPreview" class="interest-grid">
+<div class="interest-card">
+<span class="interest-icon">&#129504;</span>
+<div>
+<strong>Creative</strong>
+<span>Ideas, design &amp;imagination</span>
+</div>
+</div>
+
+<div class="interest-card">
+<span class="interest-icon">&#128187;</span>
+<div>
+<strong>Technology</strong>
+<span>Digital tools &amp; systems</span>
+</div>
+</div>
+
+<div class="interest-card">
+<span class="interest-icon">&#127919;</span>
+<div>
+<strong>People-Focused</strong>
+<span>Helping &amp;understanding others</span>
+</div>
+</div>
+
+<div class="interest-card">
+<span class="interest-icon">&#128200;</span>
+<div>
+<strong>Analytical</strong>
+<span>Patterns, logic &amp; problem solving</span>
+</div>
+</div>
+
+<div class="interest-card">
+<span class="interest-icon">&#129330;</span>
+<div>
+<strong>Hands-on</strong>
+<span>Building, fixing &amp; doing</span>
+</div>
+</div>
+
+<div class="interest-card">
+<span class="interest-icon">&#129309;</span>
+<div>
+<strong>Team-based</strong>
+<span>Collaborating towards a goal</span>
+</div>
+</div>
+</div>
+</div>
+
+<!-- After Quiz -->
+<div id="interestResults" class="interest-results" style="display:none;">
+<p class="interest-results-label">Your Strongest Interests</p>
+<div id="interestResultsList" class="interest-results-list"></div>
+</div>
+
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
